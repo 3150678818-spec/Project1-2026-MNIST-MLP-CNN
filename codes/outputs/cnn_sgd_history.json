@@ -1,0 +1,28 @@
+{
+  "epoch_train_loss": [
+    1.9006806524254418,
+    0.9493767238007993,
+    0.6056885691927166
+  ],
+  "epoch_train_acc": [
+    0.41943359375,
+    0.74072265625,
+    0.82568359375
+  ],
+  "epoch_valid_loss": [
+    1.358937429021172,
+    0.7428482425712589,
+    0.5910256654950706
+  ],
+  "epoch_valid_acc": [
+    0.618,
+    0.762,
+    0.822
+  ],
+  "valid_acc": 0.822,
+  "valid_loss": 0.5910256654950706,
+  "test_acc": 0.811,
+  "test_loss": 0.6036793541040864,
+  "best_valid_acc": 0.822,
+  "model_path": "C:\\Users\\31506\\Desktop\\\u795e\u7ecf\u7f51\u7edc\u4e0e\u6df1\u5ea6\u5b66\u4e60\\Project1-2026\\PJ1\\codes\\outputs\\models\\cnn_sgd\\best_model.pickle"
+}

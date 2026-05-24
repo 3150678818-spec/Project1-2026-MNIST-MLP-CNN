@@ -1,0 +1,28 @@
+{
+  "epoch_train_loss": [
+    1.2367362998723668,
+    0.4635282269245458,
+    0.361946869143099
+  ],
+  "epoch_train_acc": [
+    0.60986328125,
+    0.865234375,
+    0.89306640625
+  ],
+  "epoch_valid_loss": [
+    0.6140002335840602,
+    0.43378144478328395,
+    0.3887454040102377
+  ],
+  "epoch_valid_acc": [
+    0.814,
+    0.872,
+    0.888
+  ],
+  "valid_acc": 0.888,
+  "valid_loss": 0.3887454040102377,
+  "test_acc": 0.872,
+  "test_loss": 0.4215935235246412,
+  "best_valid_acc": 0.888,
+  "model_path": "C:\\Users\\31506\\Desktop\\\u795e\u7ecf\u7f51\u7edc\u4e0e\u6df1\u5ea6\u5b66\u4e60\\Project1-2026\\PJ1\\codes\\outputs\\models\\mlp_momentum\\best_model.pickle"
+}

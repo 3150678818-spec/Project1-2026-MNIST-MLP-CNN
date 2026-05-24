@@ -1,0 +1,91 @@
+{
+  "MLP baseline": {
+    "epoch_train_loss": [
+      1.5760794684826744,
+      0.8150796831641145,
+      0.5855668321827625
+    ],
+    "epoch_train_acc": [
+      0.56689453125,
+      0.8037109375,
+      0.859375
+    ],
+    "epoch_valid_loss": [
+      1.0366329480030743,
+      0.6919388403144299,
+      0.5794630043145907
+    ],
+    "epoch_valid_acc": [
+      0.768,
+      0.836,
+      0.846
+    ],
+    "valid_acc": 0.846,
+    "valid_loss": 0.5794630043145907,
+    "test_acc": 0.805,
+    "test_loss": 0.6388543703510946,
+    "best_valid_acc": 0.846,
+    "model_path": "C:\\Users\\31506\\Desktop\\\u795e\u7ecf\u7f51\u7edc\u4e0e\u6df1\u5ea6\u5b66\u4e60\\Project1-2026\\PJ1\\codes\\outputs\\models\\mlp_sgd\\best_model.pickle"
+  },
+  "CNN baseline": {
+    "epoch_train_loss": [
+      1.9006806524254418,
+      0.9493767238007993,
+      0.6056885691927166
+    ],
+    "epoch_train_acc": [
+      0.41943359375,
+      0.74072265625,
+      0.82568359375
+    ],
+    "epoch_valid_loss": [
+      1.358937429021172,
+      0.7428482425712589,
+      0.5910256654950706
+    ],
+    "epoch_valid_acc": [
+      0.618,
+      0.762,
+      0.822
+    ],
+    "valid_acc": 0.822,
+    "valid_loss": 0.5910256654950706,
+    "test_acc": 0.811,
+    "test_loss": 0.6036793541040864,
+    "best_valid_acc": 0.822,
+    "model_path": "C:\\Users\\31506\\Desktop\\\u795e\u7ecf\u7f51\u7edc\u4e0e\u6df1\u5ea6\u5b66\u4e60\\Project1-2026\\PJ1\\codes\\outputs\\models\\cnn_sgd\\best_model.pickle"
+  },
+  "MLP + Momentum": {
+    "epoch_train_loss": [
+      1.2367362998723668,
+      0.4635282269245458,
+      0.361946869143099
+    ],
+    "epoch_train_acc": [
+      0.60986328125,
+      0.865234375,
+      0.89306640625
+    ],
+    "epoch_valid_loss": [
+      0.6140002335840602,
+      0.43378144478328395,
+      0.3887454040102377
+    ],
+    "epoch_valid_acc": [
+      0.814,
+      0.872,
+      0.888
+    ],
+    "valid_acc": 0.888,
+    "valid_loss": 0.3887454040102377,
+    "test_acc": 0.872,
+    "test_loss": 0.4215935235246412,
+    "best_valid_acc": 0.888,
+    "model_path": "C:\\Users\\31506\\Desktop\\\u795e\u7ecf\u7f51\u7edc\u4e0e\u6df1\u5ea6\u5b66\u4e60\\Project1-2026\\PJ1\\codes\\outputs\\models\\mlp_momentum\\best_model.pickle"
+  },
+  "CNN robustness Gaussian noise": {
+    "clean_test_acc": 0.811,
+    "noisy_test_acc": 0.742,
+    "sigma": 0.2
+  }
+}
